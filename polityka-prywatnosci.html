@@ -349,6 +349,34 @@ p{margin:0 0 1em}
 .boksy-pas .kopula{aspect-ratio:4/3.4;border-radius:999px 999px 0 0;overflow:hidden;border-bottom:3px solid var(--zloto)}
 .boksy-pas .kopula img{width:100%;height:100%;object-fit:cover}
 .link-dalej{display:inline-flex;margin-top:22px}
+/* menu boksy: grupy przekasek */
+.boks-wstep{padding-bottom:clamp(20px,3vw,36px)}
+.boks-kat{padding:clamp(48px,6vw,90px) 0}
+.boks-kat:nth-of-type(odd){background:var(--szary)}
+.boks-uklad{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,70px);align-items:center}
+.boks-odwr .kopula{order:2}
+.boks-uklad .kopula{position:relative;margin:0;aspect-ratio:1/1.05;border-radius:999px 999px 0 0;overflow:hidden;border-bottom:3px solid var(--zloto);background:var(--szary)}
+.boks-uklad .kopula img{width:100%;height:100%;object-fit:cover}
+.poglad{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:rgba(14,14,14,.82);color:#fff;font-size:12.5px;font-weight:600;letter-spacing:.04em;padding:5px 12px;border-radius:2px;white-space:nowrap}
+.boks-uklad .karta{padding:clamp(26px,3vw,40px) clamp(22px,3vw,40px)}
+.boks-kat:nth-of-type(even) .karta{background:var(--szary)}
+.boks-uklad .karta .klosz{width:56px;height:26px;margin-bottom:6px}
+.boks-uklad .karta h2{font-size:clamp(1.9rem,1.4rem + 1.5vw,2.6rem)}
+.boks-uklad .karta .min{font-weight:600;color:var(--zloto-t);font-size:15px;margin:4px 0 12px}
+.boks-uklad .karta li{font-size:16.5px}
+.boks-uklad .karta li b{font-size:17px}
+.galeria-wsp{grid-auto-flow:dense}
+.real-uklad.bez-listy{grid-template-columns:1fr}
+@media (max-width:900px){
+ .boks-uklad{grid-template-columns:1fr}
+ .boks-odwr .kopula{order:0}
+ .boks-uklad .kopula{max-width:460px;width:100%;margin:0 auto;aspect-ratio:4/3.6}
+ .galeria-wsp a.duze{grid-row:auto;aspect-ratio:4/3}
+}
+@media (max-width:640px){
+ .boks-uklad .karta li{font-size:15.5px}
+ .poglad{font-size:11.5px;bottom:10px}
+}
 @media (max-width:1080px){.skladniki{grid-template-columns:1fr 1fr}.wartosci{grid-template-columns:1fr 1fr}}
 @media (max-width:900px){
  .kroki{grid-template-columns:1fr}
@@ -407,7 +435,7 @@ p{margin:0 0 1em}
 <section class="baner ciemny"><div class="w"><nav class="okruchy" aria-label="Okruszki"><a href="index.html">Start</a><span>Polityka prywatności</span></nav><h1>Polityka prywatności</h1><p>Jak wykorzystujemy dane podane w formularzu i pliki cookies na tej stronie.</p></div></section>
 <section class="sekcja"><div class="w tekst-prawny">
 <h2 style="margin-top:0">Administrator danych</h2>
-<p>Administratorem danych osobowych jest Izabela Turek, prowadząca działalność pod nazwą Sztuka Smaku Catering. Kontakt w sprawie danych: <a href="mailto:kontakt@sztukasmakucatering.pl">kontakt@sztukasmakucatering.pl</a>, tel. <a href="tel:+48883500791">883 500 791</a>.</p>
+<p>Administratorem danych osobowych jest Izabela Turek, prowadząca działalność gospodarczą pod nazwą Sztuka Smaku Catering, ul. Bieszkowicka 65A, 80-178 Gdańsk, NIP 839-302-16-63. Kontakt w sprawie danych: <a href="mailto:kontakt@sztukasmakucatering.pl">kontakt@sztukasmakucatering.pl</a>, tel. <a href="tel:+48883500791">883 500 791</a>.</p>
 <h2>Jakie dane i w jakim celu</h2>
 <p>Przez formularz kontaktowy zbieramy dane, które Państwo sami podają: imię i nazwisko, telefon lub adres e-mail, datę wydarzenia, liczbę gości i treść wiadomości. Wykorzystujemy je wyłącznie, żeby odpowiedzieć na zapytanie i przygotować ofertę lub zamówienie (art. 6 ust. 1 lit. a i b RODO).</p>
 <h2>Jak długo przechowujemy dane</h2>
@@ -441,7 +469,7 @@ p{margin:0 0 1em}
    </div>
   </div>
   <div class="stopka-dol">
-   <span>&copy; 2026 Sztuka Smaku Catering, Izabela Turek</span>
+   <span>&copy; 2026 Sztuka Smaku Catering, Izabela Turek, NIP 839-302-16-63</span>
    <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=sztukasmakucatering.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
   </div>
  </div>

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow" data-podglad>
-<title>Menu boksy z przekąskami - catering Trójmiasto | Sztuka Smaku Catering</title>
-<meta name="description" content="Boksy z przekąskami od Sztuki Smaku: tortille, mini burgery, bruschetty, roladki, tatar z łososia, tarty i mini desery. Na spotkania, szkolenia i przyjęcia w Trójmieście.">
+<title>Menu boksy z przekąskami i ceny - catering Trójmiasto | Sztuka Smaku Catering</title>
+<meta name="description" content="Menu boksy Sztuki Smaku z cenami: bagietki, croissanty i pinsa, mini burgery, bułeczki bao, tacos i połówki tortilli od 9 zł za sztukę. Na spotkania, szkolenia i przyjęcia w Trójmieście.">
 <link rel="canonical" href="https://sztukasmakucatering.pl/menu-boksy/">
-<meta property="og:title" content="Menu boksy z przekąskami - catering Trójmiasto | Sztuka Smaku Catering">
-<meta property="og:description" content="Boksy z przekąskami od Sztuki Smaku: tortille, mini burgery, bruschetty, roladki, tatar z łososia, tarty i mini desery. Na spotkania, szkolenia i przyjęcia w Trójmieście.">
+<meta property="og:title" content="Menu boksy z przekąskami i ceny - catering Trójmiasto | Sztuka Smaku Catering">
+<meta property="og:description" content="Menu boksy Sztuki Smaku z cenami: bagietki, croissanty i pinsa, mini burgery, bułeczki bao, tacos i połówki tortilli od 9 zł za sztukę. Na spotkania, szkolenia i przyjęcia w Trójmieście.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta name="theme-color" content="#0e0e0e">
@@ -350,6 +350,34 @@ p{margin:0 0 1em}
 .boksy-pas .kopula{aspect-ratio:4/3.4;border-radius:999px 999px 0 0;overflow:hidden;border-bottom:3px solid var(--zloto)}
 .boksy-pas .kopula img{width:100%;height:100%;object-fit:cover}
 .link-dalej{display:inline-flex;margin-top:22px}
+/* menu boksy: grupy przekasek */
+.boks-wstep{padding-bottom:clamp(20px,3vw,36px)}
+.boks-kat{padding:clamp(48px,6vw,90px) 0}
+.boks-kat:nth-of-type(odd){background:var(--szary)}
+.boks-uklad{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,70px);align-items:center}
+.boks-odwr .kopula{order:2}
+.boks-uklad .kopula{position:relative;margin:0;aspect-ratio:1/1.05;border-radius:999px 999px 0 0;overflow:hidden;border-bottom:3px solid var(--zloto);background:var(--szary)}
+.boks-uklad .kopula img{width:100%;height:100%;object-fit:cover}
+.poglad{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:rgba(14,14,14,.82);color:#fff;font-size:12.5px;font-weight:600;letter-spacing:.04em;padding:5px 12px;border-radius:2px;white-space:nowrap}
+.boks-uklad .karta{padding:clamp(26px,3vw,40px) clamp(22px,3vw,40px)}
+.boks-kat:nth-of-type(even) .karta{background:var(--szary)}
+.boks-uklad .karta .klosz{width:56px;height:26px;margin-bottom:6px}
+.boks-uklad .karta h2{font-size:clamp(1.9rem,1.4rem + 1.5vw,2.6rem)}
+.boks-uklad .karta .min{font-weight:600;color:var(--zloto-t);font-size:15px;margin:4px 0 12px}
+.boks-uklad .karta li{font-size:16.5px}
+.boks-uklad .karta li b{font-size:17px}
+.galeria-wsp{grid-auto-flow:dense}
+.real-uklad.bez-listy{grid-template-columns:1fr}
+@media (max-width:900px){
+ .boks-uklad{grid-template-columns:1fr}
+ .boks-odwr .kopula{order:0}
+ .boks-uklad .kopula{max-width:460px;width:100%;margin:0 auto;aspect-ratio:4/3.6}
+ .galeria-wsp a.duze{grid-row:auto;aspect-ratio:4/3}
+}
+@media (max-width:640px){
+ .boks-uklad .karta li{font-size:15.5px}
+ .poglad{font-size:11.5px;bottom:10px}
+}
 @media (max-width:1080px){.skladniki{grid-template-columns:1fr 1fr}.wartosci{grid-template-columns:1fr 1fr}}
 @media (max-width:900px){
  .kroki{grid-template-columns:1fr}
@@ -379,6 +407,7 @@ p{margin:0 0 1em}
 
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://sztukasmakucatering.pl/"}, {"@type": "ListItem", "position": 2, "name": "Menu boksy", "item": "https://sztukasmakucatering.pl/menu-boksy/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Menu", "name": "Menu boksy - Sztuka Smaku Catering", "inLanguage": "pl", "hasMenuSection": [{"@type": "MenuSection", "name": "Kanapki", "hasMenuItem": [{"@type": "MenuItem", "name": "Bagietka z salami, papryką, sałatą i sosem aioli", "offers": {"@type": "Offer", "price": "13", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Bagietka z prosciutto, sałatą i kremowym sosem", "offers": {"@type": "Offer", "price": "13", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Bagietka z serem brie, rukolą, żurawiną i orzechami włoskimi", "offers": {"@type": "Offer", "price": "13", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Bagietka z jajkiem na twardo, majonezem i szczypiorkiem", "offers": {"@type": "Offer", "price": "13", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Mini kanapki dekoracyjne MIX: szynka, ser, serek śmietankowy, sałata, hummus", "offers": {"@type": "Offer", "price": "9", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Croissant z szynką, serem, sałatą i ogórkiem", "offers": {"@type": "Offer", "price": "12", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Croissant z pesto bazyliowym, pomidorem i mozzarellą", "offers": {"@type": "Offer", "price": "12", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Croissant z chorizo, serem mimolette i ogórkiem piklowym", "offers": {"@type": "Offer", "price": "12", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Pinsa sandwich z dodatkami: salami, cebula, chorizo", "offers": {"@type": "Offer", "price": "15", "priceCurrency": "PLN"}}]}, {"@type": "MenuSection", "name": "Mini burgery", "hasMenuItem": [{"@type": "MenuItem", "name": "Mini burger wołowy z serem cheddar, boczkiem, czerwoną cebulą i pomidorem", "offers": {"@type": "Offer", "price": "15", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Mini burger z polędwiczką drobiową w panko, serem cheddar i piklami", "offers": {"@type": "Offer", "price": "15", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Mini burger z szarpaną wieprzowiną i domowym coleslawem", "offers": {"@type": "Offer", "price": "15", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Mini burger z krewetką w panko i krążkiem kalmara", "offers": {"@type": "Offer", "price": "16", "priceCurrency": "PLN"}}]}, {"@type": "MenuSection", "name": "Bao buns", "hasMenuItem": [{"@type": "MenuItem", "name": "Bułeczka bao z szarpanym kurczakiem, surówką z czerwonej kapusty, sosem sezamowym i kolendrą", "offers": {"@type": "Offer", "price": "12", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Bułeczka bao z krewetką w panko i surówką azjatycką z ogórkiem i marchewką", "offers": {"@type": "Offer", "price": "15", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Bułeczka bao z kaczką i sosem hoisin", "offers": {"@type": "Offer", "price": "15", "priceCurrency": "PLN"}}]}, {"@type": "MenuSection", "name": "Tacos", "hasMenuItem": [{"@type": "MenuItem", "name": "Tacos z mięsem mielonym na ostro i warzywami", "offers": {"@type": "Offer", "price": "11", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Tacos z kurczakiem, warzywami i awokado", "offers": {"@type": "Offer", "price": "11", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Tacos z krewetkami, warzywami i sałatą", "offers": {"@type": "Offer", "price": "13", "priceCurrency": "PLN"}}]}, {"@type": "MenuSection", "name": "Tortille (połówki)", "hasMenuItem": [{"@type": "MenuItem", "name": "Tortilla z kurczakiem, papryką i guacamole", "offers": {"@type": "Offer", "price": "10", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Tortilla z kurczakiem w panko, ogórkiem, mango i żółtą papryką", "offers": {"@type": "Offer", "price": "10", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Tortilla z serkiem śmietankowym, łososiem i rukolą", "offers": {"@type": "Offer", "price": "12", "priceCurrency": "PLN"}}, {"@type": "MenuItem", "name": "Tortilla z szarpaną wieprzowiną i surówką orientalną", "offers": {"@type": "Offer", "price": "10", "priceCurrency": "PLN"}}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#tresc">Przejdź do treści</a>
@@ -410,21 +439,72 @@ p{margin:0 0 1em}
  <div class="w">
   <nav class="okruchy" aria-label="Okruszki"><a href="index.html">Start</a><span>Menu boksy</span></nav>
   <h1>Menu boksy z przekąskami</h1>
-  <p>Boksy z przekąskami ze świeżych składników: na spotkanie w biurze, szkolenie, przyjęcie w domu albo jako poczęstunek dla gości. Składamy je z dań naszej kuchni.</p>
+  <p>Boksy składamy z kilku rodzajów przekąsek: kanapek, mini burgerów, bułeczek bao, tacos i połówek tortilli. Na spotkanie w biurze, szkolenie albo przyjęcie w domu.</p>
  </div>
 </section>
-<section class="sekcja">
+<section class="sekcja boks-wstep">
  <div class="w">
-  <div class="naglowek"><svg class="klosz" aria-hidden="true"><use href="#klosz"/></svg><h2>Z czego składamy boksy</h2><p>Do boksów wybieramy przekąski, które dobrze znoszą transport i wygodnie je się bez sztućców. Ceny pojedynczych pozycji według naszego menu.</p></div>
-  <div class="skladniki"><article class="skladnik"><div class="kopula"><img src="img/x-tortille.webp" width="1420" height="1969" loading="lazy" decoding="async" alt="Tortille i wrapy na drewnianej desce"></div><h3>Tortille i wrapy</h3><p>połówki tortilli, np. z kurczakiem i guacamole, od <b>9 zł</b></p></article><article class="skladnik"><div class="kopula"><img src="img/x-burgery.webp" width="900" height="900" loading="lazy" decoding="async" alt="Mini burgery wołowe z pomidorem i boczkiem"></div><h3>Mini burgery</h3><p>wołowe, drobiowe, z krewetką albo wege, od <b>14 zł</b></p></article><article class="skladnik"><div class="kopula"><img src="img/x-bruschetty.webp" width="1400" height="1050" loading="lazy" decoding="async" alt="Bruschetty z figą, serkiem i miętą"></div><h3>Bruschetty</h3><p>np. z figą, ubijaną fetą i miętą, od <b>9 zł</b></p></article><article class="skladnik"><div class="kopula"><img src="img/x-roladki.webp" width="800" height="1067" loading="lazy" decoding="async" alt="Roladki z grillowanej cukinii z serkiem na rukoli"></div><h3>Roladki warzywne</h3><p>z cukinii lub bakłażana, od <b>8 zł</b></p></article><article class="skladnik"><div class="kopula"><img src="img/x-tatar.webp" width="800" height="800" loading="lazy" decoding="async" alt="Tatar z łososia z awokado"></div><h3>Tatar z łososia</h3><p>z awokado i szalotką na pieczywie, <b>12 zł</b></p></article><article class="skladnik"><div class="kopula"><img src="img/x-szaszlyki.webp" width="1400" height="1050" loading="lazy" decoding="async" alt="Szaszłyki caprese i melon z prosciutto na desce"></div><h3>Przekąski na desce</h3><p>deski wędlin, serów i bruschett, od <b>120 zł</b></p></article><article class="skladnik"><div class="kopula"><img src="img/x-tarta.webp" width="900" height="900" loading="lazy" decoding="async" alt="Tarta wytrawna z rukolą i pomidorkami"></div><h3>Tarty wytrawne</h3><p>średnica 30 cm, od <b>100 zł</b></p></article><article class="skladnik"><div class="kopula"><img src="img/x-desery.webp" width="640" height="480" loading="lazy" decoding="async" alt="Mini desery w słoikach i tarta z owocami"></div><h3>Mini desery</h3><p>w słoikach, <b>10 zł</b> za sztukę</p></article></div>
+  <div class="naglowek"><svg class="klosz" aria-hidden="true"><use href="#klosz"/></svg><h2>Z czego składamy boksy</h2><p>Do boksu wybierają Państwo przekąski z pięciu grup poniżej. Ceny podajemy za sztukę, a liczbę sztuk i skład boksu dobieramy do liczby gości.</p></div>
  </div>
 </section>
+<nav class="kat-nav" aria-label="Grupy przekąsek"><div class="w"><a href="#kanapki">Kanapki</a><a href="#mini-burgery">Mini burgery</a><a href="#bao">Bao buns</a><a href="#tacos">Tacos</a><a href="#tortille">Tortille (połówki)</a></div></nav>
+<section class="boks-kat" id="kanapki">
+ <div class="w boks-uklad">
+  <figure class="kopula"><img src="img/p-kanapki-1400.webp" srcset="img/p-kanapki-800.webp 800w, img/p-kanapki-1400.webp 1400w" sizes="(max-width:900px) 92vw, 520px" width="1400" height="934" loading="lazy" decoding="async" alt="Bagietki z sałatą i sosem na drewnianej tacy"><span class="poglad">Zdjęcie poglądowe</span></figure>
+  <div class="karta">
+   <svg class="klosz" aria-hidden="true"><use href="#klosz"/></svg>
+   <h2>Kanapki</h2><p class="min">od 9 zł za sztukę</p>
+   <ul><li><span>Bagietka z salami, papryką, sałatą i sosem aioli</span><b>13 zł</b></li><li><span>Bagietka z prosciutto, sałatą i kremowym sosem</span><b>13 zł</b></li><li><span>Bagietka z serem brie, rukolą, żurawiną i orzechami włoskimi</span><b>13 zł</b></li><li><span>Bagietka z jajkiem na twardo, majonezem i szczypiorkiem</span><b>13 zł</b></li><li><span>Mini kanapki dekoracyjne MIX: szynka, ser, serek śmietankowy, sałata, hummus</span><b>9 zł</b></li><li><span>Croissant z szynką, serem, sałatą i ogórkiem</span><b>12 zł</b></li><li><span>Croissant z pesto bazyliowym, pomidorem i mozzarellą</span><b>12 zł</b></li><li><span>Croissant z chorizo, serem mimolette i ogórkiem piklowym</span><b>12 zł</b></li><li><span>Pinsa sandwich z dodatkami: salami, cebula, chorizo</span><b>15 zł</b></li></ul>
+  </div>
+ </div>
+</section>
+<section class="boks-kat boks-odwr" id="mini-burgery">
+ <div class="w boks-uklad">
+  <figure class="kopula"><img src="img/x-burgery.webp" width="900" height="900" loading="lazy" decoding="async" alt="Mini burgery wołowe z pomidorem i boczkiem"></figure>
+  <div class="karta">
+   <svg class="klosz" aria-hidden="true"><use href="#klosz"/></svg>
+   <h2>Mini burgery</h2><p class="min">od 15 zł za sztukę</p>
+   <ul><li><span>Mini burger wołowy z serem cheddar, boczkiem, czerwoną cebulą i pomidorem</span><b>15 zł</b></li><li><span>Mini burger z polędwiczką drobiową w panko, serem cheddar i piklami</span><b>15 zł</b></li><li><span>Mini burger z szarpaną wieprzowiną i domowym coleslawem</span><b>15 zł</b></li><li><span>Mini burger z krewetką w panko i krążkiem kalmara</span><b>16 zł</b></li></ul>
+  </div>
+ </div>
+</section>
+<section class="boks-kat" id="bao">
+ <div class="w boks-uklad">
+  <figure class="kopula"><img src="img/p-bao-1400.webp" srcset="img/p-bao-800.webp 800w, img/p-bao-1400.webp 1400w" sizes="(max-width:900px) 92vw, 520px" width="1400" height="933" loading="lazy" decoding="async" alt="Bułeczki bao z mięsem, sosem i kiełkami w bambusowym koszyku"><span class="poglad">Zdjęcie poglądowe</span></figure>
+  <div class="karta">
+   <svg class="klosz" aria-hidden="true"><use href="#klosz"/></svg>
+   <h2>Bao buns</h2><p class="min">od 12 zł za sztukę</p>
+   <ul><li><span>Bułeczka bao z szarpanym kurczakiem, surówką z czerwonej kapusty, sosem sezamowym i kolendrą</span><b>12 zł</b></li><li><span>Bułeczka bao z krewetką w panko i surówką azjatycką z ogórkiem i marchewką</span><b>15 zł</b></li><li><span>Bułeczka bao z kaczką i sosem hoisin</span><b>15 zł</b></li></ul>
+  </div>
+ </div>
+</section>
+<section class="boks-kat boks-odwr" id="tacos">
+ <div class="w boks-uklad">
+  <figure class="kopula"><img src="img/p-tacos-1400.webp" srcset="img/p-tacos-800.webp 800w, img/p-tacos-1400.webp 1400w" sizes="(max-width:900px) 92vw, 520px" width="1400" height="2100" loading="lazy" decoding="async" alt="Tacos z chrupiącym nadzieniem i ziołami na drewnianej desce"><span class="poglad">Zdjęcie poglądowe</span></figure>
+  <div class="karta">
+   <svg class="klosz" aria-hidden="true"><use href="#klosz"/></svg>
+   <h2>Tacos</h2><p class="min">od 11 zł za sztukę</p>
+   <ul><li><span>Tacos z mięsem mielonym na ostro i warzywami</span><b>11 zł</b></li><li><span>Tacos z kurczakiem, warzywami i awokado</span><b>11 zł</b></li><li><span>Tacos z krewetkami, warzywami i sałatą</span><b>13 zł</b></li></ul>
+  </div>
+ </div>
+</section>
+<section class="boks-kat" id="tortille">
+ <div class="w boks-uklad">
+  <figure class="kopula"><img src="img/x-tortille.webp" width="1420" height="1969" loading="lazy" decoding="async" alt="Połówki tortilli z warzywami na desce"></figure>
+  <div class="karta">
+   <svg class="klosz" aria-hidden="true"><use href="#klosz"/></svg>
+   <h2>Tortille (połówki)</h2><p class="min">od 10 zł za sztukę</p>
+   <ul><li><span>Tortilla z kurczakiem, papryką i guacamole</span><b>10 zł</b></li><li><span>Tortilla z kurczakiem w panko, ogórkiem, mango i żółtą papryką</span><b>10 zł</b></li><li><span>Tortilla z serkiem śmietankowym, łososiem i rukolą</span><b>12 zł</b></li><li><span>Tortilla z szarpaną wieprzowiną i surówką orientalną</span><b>10 zł</b></li></ul>
+  </div>
+ </div>
+</section>
+<section class="sekcja" style="padding-top:clamp(28px,4vw,48px)"><div class="w"><p class="ceny-uwaga">Zdjęcia oznaczone jako poglądowe pokazują rodzaj przekąski. Wkrótce zastąpimy je zdjęciami naszych boksów.</p></div></section>
 <section class="sekcja" style="background:var(--szary)">
  <div class="w">
   <div class="naglowek"><svg class="klosz" aria-hidden="true"><use href="#klosz"/></svg><h2>Jak zamówić boks?</h2></div>
   <ol class="kroki">
    <li><b>Termin i liczba osób</b><p>Proszę podać datę, godzinę i liczbę gości, dla których mają być boksy.</p></li>
-   <li><b>Wybór przekąsek</b><p>Doradzimy skład boksu: na słono, na słodko, wege albo mieszany, według Państwa preferencji.</p></li>
+   <li><b>Wybór przekąsek</b><p>Wybierają Państwo przekąski z menu, a my doradzimy, ile sztuk zamówić i jak je połączyć.</p></li>
    <li><b>Potwierdzenie</b><p>Przesyłamy skład i cenę, a po potwierdzeniu przygotowujemy boksy na wskazany termin.</p></li>
   </ol>
  </div>
@@ -432,7 +512,7 @@ p{margin:0 0 1em}
 <section class="pas">
  <div class="w">
   <div><h2>Zamów boksy na spotkanie lub przyjęcie</h2><p>Napisz albo zadzwoń: przygotujemy propozycję składu boksów pod liczbę gości i okazję.</p></div>
-  <div class="przyciski"><a class="btn btn-zloto" href="kontakt.html?temat=boks">Zapytaj o boksy</a><a class="btn btn-bialy" href="oferta.html#finger">Finger food w menu</a></div>
+  <div class="przyciski"><a class="btn btn-zloto" href="kontakt.html?temat=boks">Zapytaj o boksy</a><a class="btn btn-bialy" href="tel:+48883500791">883 500 791</a></div>
  </div>
 </section>
 </main>
@@ -457,7 +537,7 @@ p{margin:0 0 1em}
    </div>
   </div>
   <div class="stopka-dol">
-   <span>&copy; 2026 Sztuka Smaku Catering, Izabela Turek</span>
+   <span>&copy; 2026 Sztuka Smaku Catering, Izabela Turek, NIP 839-302-16-63</span>
    <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=sztukasmakucatering.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
   </div>
  </div>
